@@ -2,6 +2,7 @@
   "name": "ngx-admin",
   "version": "10.0.0",
   "license": "MIT",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bondar-artem/pw-practice-app.git"
@@ -41,6 +42,7 @@
     "ngx-echarts": "^4.2.2",
     "normalize.css": "6.0.0",
     "pace-js": "1.0.2",
+    "playwright": "^1.59.1",
     "roboto-fontface": "0.8.0",
     "rxjs": "6.6.2",
     "rxjs-compat": "6.3.0",
@@ -66,6 +68,7 @@
     "@angular/compiler-cli": "^14.2.12",
     "@angular/language-service": "14.2.12",
     "@fortawesome/fontawesome-free": "^5.2.0",
+    "@playwright/test": "^1.59.1",
     "@types/leaflet": "1.2.3",
     "@types/node": "^12.12.70",
     "codelyzer": "^0.0.28",
